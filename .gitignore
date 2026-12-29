@@ -1,0 +1,12 @@
+# Binary images and data files
+*.erofs
+*.id
+*.sha256
+local-data/*.erofs
+local-data/*.id
+local-data/*.sha256
+*.zip
+*.gz
+# Build outputs
+vendor/
+*.wasm
